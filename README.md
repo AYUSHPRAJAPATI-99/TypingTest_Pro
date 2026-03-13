@@ -25,7 +25,7 @@ It also provides a **custom paragraph feature**, allowing users to add their own
 ---
 
 ## 📂 Project Structure
-
+```
 TypingTest_Pro/
 │
 ├── myvenv/                 # Virtual environment
@@ -59,7 +59,7 @@ TypingTest_Pro/
 ├── README.md               # Project documentation
 └── requirements.txt        # Python dependencies
 
----
+```
 
 ## ⚙️ Installation
 
