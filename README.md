@@ -37,7 +37,7 @@ TypingTest_Pro/
 |   |__..
 |   |__..
 |
-├── typing_app/
+├── typing_project/
 │   ├── models.py
 │   ├── views.py
 │   ├── urls.py
