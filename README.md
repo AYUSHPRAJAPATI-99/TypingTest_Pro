@@ -26,25 +26,38 @@ It also provides a **custom paragraph feature**, allowing users to add their own
 
 ## 📂 Project Structure
 
-```
 TypingTest_Pro/
 │
-├── manage.py
-├── requirements.txt
-├── README.md
-|
-│__ testapp
-|   |__..
-|   |__..
-|
-├── typing_project/
-│   ├── models.py
-│   ├── views.py
-│   ├── urls.py
-│   └── templates/
+├── myvenv/                 # Virtual environment
 │
-└── static/
-```
+├── testapp/                # Django app
+│   ├── migrations/         # Database migration files
+│   ├── templates/          # HTML templates
+│   ├── __init__.py
+│   ├── admin.py            # Admin configuration
+│   ├── apps.py             # App configuration
+│   ├── models.py           # Database models
+│   ├── sitemaps.py         # Sitemap configuration
+│   ├── story_data.py       # Story / typing data
+│   ├── tests.py            # Unit tests
+│   ├── urls.py             # App URL routes
+│   └── views.py            # View logic
+│
+├── typing_project/         # Main Django project
+│   ├── __pycache__/
+│   ├── static/             # Static files (CSS, JS, images)
+│   ├── __init__.py
+│   ├── asgi.py             # ASGI configuration
+│   ├── settings.py         # Project settings
+│   ├── urls.py             # Main URL configuration
+│   └── wsgi.py             # WSGI configuration
+│
+├── .env                    # Environment variables
+├── .gitignore              # Git ignored files
+├── db.sqlite3              # SQLite database
+├── manage.py               # Django management script
+├── README.md               # Project documentation
+└── requirements.txt        # Python dependencies
 
 ---
 
